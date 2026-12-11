@@ -1,0 +1,3 @@
+id: kb-014
+topic: orders
+text: Cash on Delivery (COD) is available across most serviceable pin codes in India for orders up to ₹3,000, with a ₹40 COD handling fee. UPI, credit/debit cards, and net banking have zero extra fees.

@@ -1,0 +1,3 @@
+id: kb-013
+topic: offers
+text: Monthly Cold Brew Subscription saves 10% on every recurring 6-pack or 12-pack delivery and includes priority dispatch. You can pause, skip, or cancel anytime before the next billing date.

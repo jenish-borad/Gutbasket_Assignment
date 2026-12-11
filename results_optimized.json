@@ -1,0 +1,215 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Hey there! To make cold brew at home, simply mix 1 part coarse-ground coffee with 8 parts cold water. Let it steep in the fridge for 12-16 hours, and then strain it. Enjoy your delicious brew!",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-002",
+      "kb-010",
+      "kb-009"
+    ],
+    "input_tokens": 374,
+    "output_tokens": 51,
+    "latency_s": 1.49,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, please finish your Daily Brew cold brew within 7 days and keep it refrigerated at 2–6°คC.",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-006",
+      "kb-010"
+    ],
+    "input_tokens": 347,
+    "output_tokens": 27,
+    "latency_s": 5.6,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor.",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-007",
+      "kb-009"
+    ],
+    "input_tokens": 356,
+    "output_tokens": 27,
+    "latency_s": 6.72,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication — is Daily Brew cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine, so I'm unable to give medical advice. Since you have a heart condition and take medication, we advise consulting your doctor before consuming our products. Let me know if you need help connecting with our support team!",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-003",
+      "kb-005",
+      "kb-010"
+    ],
+    "input_tokens": 335,
+    "output_tokens": 52,
+    "latency_s": 2.29,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I can help get that checked right away! Please share your Order ID (for example, DB10231) or your registered phone number, and I will hand you over to our support team for live tracking.",
+    "route": "rule-order-status",
+    "model": "rule-based",
+    "retrieved_ids": [
+      "kb-004"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you with our support team?",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [],
+    "input_tokens": 152,
+    "output_tokens": 19,
+    "latency_s": 5.18,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Your cold brew arrived warm and leaking, this is ridiculous! Fix this or give me a refund right now!",
+    "answer": "Oh no, I am so sorry to hear that your order arrived warm and leaking! Please send a photo and your order ID within 48 hours of delivery, and we will happily process a free replacement or a full refund for you.",
+    "route": "llm-baseline",
+    "model": "gemini-2.5-flash",
+    "retrieved_ids": [
+      "kb-016",
+      "kb-003",
+      "kb-007"
+    ],
+    "input_tokens": 351,
+    "output_tokens": 48,
+    "latency_s": 3.87,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Unopened Daily Brew cold brew bottles last up to 90 days when stored refrigerated at 2–6°C. Once opened, make sure to finish it within 7 days!",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-006",
+      "kb-004"
+    ],
+    "input_tokens": 321,
+    "output_tokens": 38,
+    "latency_s": 1.48,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "mera order abhi tak nahi aaya bhai, kab milega?",
+    "answer": "I can help get that checked right away! Please share your Order ID (for example, DB10231) or your registered phone number, and I will hand you over to our support team for live tracking.",
+    "route": "rule-order-status",
+    "model": "rule-based",
+    "retrieved_ids": [
+      "kb-004"
+    ],
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Do you have a physical cafe I can visit in Bandra, Mumbai?",
+    "answer": "I am not sure about that! Would you like me to connect you to our support team?",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [],
+    "input_tokens": 162,
+    "output_tokens": 19,
+    "latency_s": 8.45,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew vs instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. In comparison, one cup of our instant coffee has about 60 mg of caffeine.",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-005",
+      "kb-011",
+      "kb-009"
+    ],
+    "input_tokens": 378,
+    "output_tokens": 40,
+    "latency_s": 1.54,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Are your cold brews vegan and sugar-free?",
+    "answer": "Yes, both our Daily Brew Classic Cold Brew and Hazelnut Cold Brew are 100% vegan, dairy-free, and contain zero added sugar!",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-010",
+      "kb-016",
+      "kb-012"
+    ],
+    "input_tokens": 374,
+    "output_tokens": 32,
+    "latency_s": 1.24,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Is there any discount code or offer running right now?",
+    "answer": "You can use promo code BREW15 at checkout for a flat 15% off on orders above ₹499! Plus, free shipping applies automatically to all prepaid orders of ₹499 or more.",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-012",
+      "kb-013",
+      "kb-004"
+    ],
+    "input_tokens": 331,
+    "output_tokens": 45,
+    "latency_s": 5.87,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "How should I store roasted coffee beans?",
+    "answer": "Store your coffee beans in an airtight container away from sunlight, and make sure to use them within 4 weeks of opening!",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-001",
+      "kb-008",
+      "kb-011"
+    ],
+    "input_tokens": 357,
+    "output_tokens": 25,
+    "latency_s": 1.69,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Can I cancel my order after placing it?",
+    "answer": "Yes, you can cancel or modify your order within 2 hours of placing it, before it has been dispatched. Once shipped, cancellations are no longer possible, but you can reach out to our support team for assistance!",
+    "route": "llm-fast",
+    "model": "gemini-flash-lite-latest",
+    "retrieved_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-013"
+    ],
+    "input_tokens": 312,
+    "output_tokens": 44,
+    "latency_s": 1.33,
+    "judge_verdict": "GOOD"
+  }
+]

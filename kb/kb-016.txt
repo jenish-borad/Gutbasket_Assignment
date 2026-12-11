@@ -1,0 +1,3 @@
+id: kb-016
+topic: orders
+text: Because coffee and cold brew are perishable food items, opened products cannot be returned. However, if your order arrives damaged, leaking, or warm/spoiled, send a photo and your order ID within 48 hours of delivery for a free replacement or full refund (processed in 5–7 business days).

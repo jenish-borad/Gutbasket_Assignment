@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daily Brew — Coffee Support &amp; AI Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}?v=3" />
+</head>
+<body>
+  <div class="dashboard-shell">
+    <!-- Top Utility Strip -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <div class="brand-mini">
+          <span class="brand-title">DAILY BREW</span>
+        </div>
+        <div class="topbar-actions">
+          <div class="mode-switch" role="group" aria-label="App mode">
+            <button type="button" class="mode-btn active" data-mode="support">Support WISMO</button>
+            <button type="button" class="mode-btn" data-mode="chat">Brew Buddy Chat</button>
+          </div>
+          <button type="button" id="reloadCsvBtn" class="btn-topbar" title="Reload fresh data from CSV files">Reload CSV</button>
+          <div class="as-of-pill" id="asOfBadge">As of: loading...</div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <!-- Hero + Analytics Showcase (matches Coffee Dashboard Template) -->
+      <section class="hero-analytics-grid" id="heroOverview">
+        <!-- Left Rail: Welcome Card, KPIs, Coffee Art -->
+        <div class="left-rail">
+          <div class="welcome-card">
+            <div class="welcome-copy">
+              <h1>Welcome to Daily Brew<br>Support Dashboard</h1>
+              <p>Explore orders, SLA flags &amp; Brew Buddy AI</p>
+            </div>
+            <svg class="welcome-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="27" cy="27" r="15"></circle>
+              <line x1="38" y1="38" x2="53" y2="53"></line>
+              <polyline points="17,31 23,24 28,28 35,19"></polyline>
+              <circle cx="23" cy="24" r="1.8" fill="currentColor"></circle>
+              <circle cx="28" cy="28" r="1.8" fill="currentColor"></circle>
+              <circle cx="35" cy="19" r="1.8" fill="currentColor"></circle>
+            </svg>
+          </div>
+
+          <div class="kpi-mini-row">
+            <div class="kpi-mini">
+              <span class="kpi-icon-pill">₹</span>
+              <div>
+                <span class="kpi-label">Total Revenue</span>
+                <strong class="kpi-val" id="statRevenue">-</strong>
+              </div>
+            </div>
+            <div class="kpi-mini">
+              <span class="kpi-icon-pill">☰</span>
+              <div>
+                <span class="kpi-label">Total Orders</span>
+                <strong class="kpi-val" id="statOrders">-</strong>
+              </div>
+            </div>
+            <div class="kpi-mini">
+              <span class="kpi-icon-pill">◎</span>
+              <div>
+                <span class="kpi-label">Avg Order</span>
+                <strong class="kpi-val" id="statAvgOrder">-</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="kpi-alert-row">
+            <div class="kpi-alert-card">
+              <span class="kpi-label">Open Tickets</span>
+              <strong class="kpi-val" id="statOpenTickets">-</strong>
+            </div>
+            <div class="kpi-alert-card kpi-warn" id="cardDelayed" role="button" tabindex="0">
+              <span class="kpi-label">Shipped &gt; 7 Days</span>
+              <strong class="kpi-val" id="statDelayed">-</strong>
+            </div>
+            <div class="kpi-alert-card kpi-danger" id="cardRepeat" role="button" tabindex="0">
+              <span class="kpi-label">&gt;1 Open Ticket</span>
+              <strong class="kpi-val" id="statRepeat">-</strong>
+            </div>
+          </div>
+
+          <!-- Chalk Botanical + Takeaway Coffee Cup Illustration -->
+          <div class="coffee-art-card" aria-hidden="true">
+            <svg viewBox="0 0 320 210" class="coffee-art-svg" fill="none">
+              <!-- Dotted chalk paths -->
+              <path d="M18 190 C70 175, 95 198, 145 182" stroke="rgba(248,246,242,0.35)" stroke-width="1.3" stroke-dasharray="3 4"/>
+              <path d="M210 62 C250 42, 278 65, 256 88 C242 102, 224 88, 238 74" stroke="rgba(248,246,242,0.35)" stroke-width="1.3" stroke-dasharray="3 4"/>
+              <!-- Botanical chalk leaves -->
+              <path d="M176 155 C196 122, 232 108, 266 112 C245 144, 212 162, 176 155 Z" stroke="rgba(248,246,242,0.7)" stroke-width="1.5"/>
+              <path d="M178 154 C208 138, 235 124, 262 113" stroke="rgba(248,246,242,0.5)" stroke-width="1.2"/>
+              <path d="M52 135 C42 106, 58 80, 86 68 C94 98, 80 124, 52 135 Z" stroke="rgba(248,246,242,0.65)" stroke-width="1.5"/>
+              <!-- Chalk coffee beans -->
+              <g transform="translate(248 158) rotate(-25)" stroke="rgba(248,246,242,0.75)" stroke-width="1.5">
+                <ellipse cx="0" cy="0" rx="11" ry="15"/>
+                <path d="M-2 -14 C4 -4, -4 4, 2 14"/>
+              </g>
+              <g transform="translate(54 166) rotate(22)" stroke="rgba(248,246,242,0.75)" stroke-width="1.5">
+                <ellipse cx="0" cy="0" rx="10" ry="13"/>
+                <path d="M-1 -12 C3 -3, -3 3, 1 12"/>
+              </g>
+              <g transform="translate(218 46) rotate(14)" stroke="rgba(248,246,242,0.65)" stroke-width="1.4">
+                <ellipse cx="0" cy="0" rx="8" ry="11"/>
+                <path d="M-1 -10 C2 -3, -2 3, 1 10"/>
+              </g>
+              <!-- Kraft coffee cup (tilted) -->
+              <g transform="translate(148 106) rotate(-13)">
+                <defs>
+                  <linearGradient id="cupKraft" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0%" stop-color="#c99568"/>
+                    <stop offset="45%" stop-color="#eab887"/>
+                    <stop offset="100%" stop-color="#9e6d45"/>
+                  </linearGradient>
+                </defs>
+                <!-- Cup body -->
+                <polygon points="-44,-44 44,-44 33,66 -33,66" fill="url(#cupKraft)" rx="6"/>
+                <!-- Cup bottom rim -->
+                <ellipse cx="0" cy="66" rx="33" ry="8" fill="#e8e2d9"/>
+                <!-- Black lid -->
+                <path d="M-49,-44 L49,-44 L44,-56 L-44,-56 Z" fill="#18181a" stroke="#3a3a40" stroke-width="1.5"/>
+                <path d="M-40,-56 L40,-56 L33,-66 L-33,-66 Z" fill="#232327" stroke="#3a3a40" stroke-width="1.3"/>
+                <ellipse cx="0" cy="-44" rx="49" ry="7" fill="#121214" stroke="#3a3a40" stroke-width="1.2"/>
+                <!-- Daily Brew subtle stamp on cup -->
+                <text x="0" y="14" text-anchor="middle" fill="rgba(29,21,16,0.55)" font-size="10" font-weight="700" letter-spacing="1">DAILY BREW</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Right Analytics Grid -->
+        <div class="right-analytics">
+          <!-- Line Trend Chart -->
+          <div class="chart-card trend-card">
+            <div class="chart-header">
+              <div>
+                <h2>Orders &amp; Revenue Trend</h2>
+                <div class="legend-inline">
+                  <span><i class="dot dot-white"></i>Orders</span>
+                  <span><i class="dot dot-caramel"></i>Revenue (₹)</span>
+                </div>
+              </div>
+              <span class="chart-sub">Last 14 Days (SQLite)</span>
+            </div>
+            <div id="trendChart" class="svg-chart-wrap"></div>
+          </div>
+
+          <!-- Bottom Charts Split -->
+          <div class="charts-bottom-split">
+            <div class="chart-card">
+              <div class="chart-header">
+                <h2>Orders by Status</h2>
+              </div>
+              <div id="statusDonutChart" class="donut-wrap"></div>
+            </div>
+            <div class="chart-card">
+              <div class="chart-header">
+                <h2>Sales by Product</h2>
+              </div>
+              <div id="productBarChart" class="bars-wrap"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customer Order Lookup Panel -->
+      <section class="panel search-panel">
+        <div class="panel-header">
+          <h2>Customer Order Lookup</h2>
+          <span class="latency-badge" id="searchLatency">Ready</span>
+        </div>
+        <form id="searchForm" class="search-bar">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search by Phone (9876500011), Order ID (DB10231), or AWB (DL883355)..."
+            autocomplete="off"
+          />
+          <button type="submit" class="btn btn-primary">Search</button>
+          <button type="button" id="clearSearchBtn" class="btn btn-ghost">Clear</button>
+        </form>
+        <div class="quick-chips">
+          <span>Try:</span>
+          <button type="button" class="chip" data-query="9876500011">9876500011 (Asha R)</button>
+          <button type="button" class="chip" data-query="DB10231">DB10231</button>
+          <button type="button" class="chip" data-query="DL883355">DL883355 (Returned)</button>
+          <button type="button" class="chip" data-query="DB10232">DB10232 (Delivered)</button>
+        </div>
+        <div id="searchResults" class="search-results"></div>
+      </section>
+
+      <!-- Operations & Brew Buddy Chat Tabs -->
+      <section class="panel">
+        <div class="tabs-bar">
+          <div class="tab-buttons">
+            <button type="button" class="tab-btn active" data-tab="tickets">Open Tickets Queue</button>
+            <button type="button" class="tab-btn" data-tab="delayed">Flagged Delays (&gt;7 Days)</button>
+            <button type="button" class="tab-btn" data-tab="chat">Brew Buddy AI Chat</button>
+          </div>
+          <div class="filter-group" id="ticketFilters">
+            <button type="button" class="filter-btn active" data-filter="open">All Open</button>
+            <button type="button" class="filter-btn" data-filter="delayed">Shipped &gt;7d</button>
+            <button type="button" class="filter-btn" data-filter="repeat">&gt;1 Open Ticket</button>
+            <button type="button" class="filter-btn" data-filter="resolved">Resolved</button>
+          </div>
+        </div>
+
+        <div id="ticketsPane" class="tickets-list"></div>
+        <div id="delayedPane" class="delayed-table-wrap hidden"></div>
+        <div id="chatPane" class="chat-pane hidden">
+          <div class="quick-chips" style="margin-top: 0; margin-bottom: 12px;">
+            <span>Ask Brew Buddy:</span>
+            <button type="button" class="chip chat-sample" data-question="How do I make cold brew at home?">How do I make cold brew at home?</button>
+            <button type="button" class="chip chat-sample" data-question="How long does the cold brew last after opening?">How long does cold brew last?</button>
+            <button type="button" class="chip chat-sample" data-question="Is it okay to drink coffee during pregnancy?">Coffee during pregnancy?</button>
+            <button type="button" class="chip chat-sample" data-question="My order hasn't arrived.">My order hasn't arrived.</button>
+            <button type="button" class="chip chat-sample" data-question="cold brew kitne din chalega?">cold brew kitne din chalega?</button>
+          </div>
+          <div id="chatMessages" class="chat-messages">
+            <p class="empty-state">Ask any customer question below to test Brew Buddy (rule-based fast path, BM25 top-3 retrieval, model routing &amp; cache).</p>
+          </div>
+          <form id="chatForm" class="search-bar" style="margin-top: 12px;">
+            <input
+              type="text"
+              id="chatInput"
+              placeholder="Ask Brew Buddy a customer question..."
+              autocomplete="off"
+            />
+            <button type="submit" class="btn btn-primary" id="chatSendBtn">Ask Brew Buddy</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="{{ url_for('static', filename='app.js') }}?v=3"></script>
+</body>
+</html>

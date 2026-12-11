@@ -1,0 +1,51 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876500011,2026-11-26T13:05:00,whatsapp,where is my order?? still not dispatched,open
+T504,9826297533,2026-12-09T01:15:23,whatsapp,"Need my coffee before the weekend, any update on dispatch?",open
+T505,9830005727,2026-12-11T21:00:00,whatsapp,where is my order?? still not dispatched,open
+T506,9858024342,2026-12-01T09:31:34,whatsapp,App says delivered yesterday but I didn't receive the parcel,open
+T507,9852101056,2026-12-08T16:47:13,whatsapp,"Order shipped a couple days back, expected delivery date?",open
+T508,9883832717,2026-12-10T19:34:11,email,"Courier hasn't updated tracking since yesterday, please check",open
+T509,9872445234,2026-12-06T11:33:00,email,"Package marked delivered at security gate, please confirm who signed",open
+T510,9876500011,2026-11-26T04:05:00,instagram,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",open
+T511,9826297533,2026-12-11T02:15:23,whatsapp,"Need my coffee before the weekend, any update on dispatch?",open
+T512,9830005727,2026-12-11T01:30:57,whatsapp,where is my order?? still not dispatched,open
+T513,9858024342,2026-12-01T00:31:34,whatsapp,Received my box but checking on my earlier order status,open
+T514,9852101056,2026-12-08T18:47:13,email,"Courier hasn't updated tracking since yesterday, please check",open
+T515,9883832717,2026-12-10T11:34:11,email,"Order shipped a couple days back, expected delivery date?",open
+T516,9872445234,2026-12-07T06:33:00,email,Received my box but checking on my earlier order status,open
+T517,9832321899,2026-12-09T08:19:51,whatsapp,"Order shipped a couple days back, expected delivery date?",open
+T518,9843887075,2026-12-11T09:06:16,whatsapp,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",open
+T519,9848840994,2026-12-02T12:45:04,whatsapp,Received my box but checking on my earlier order status,open
+T520,9863121477,2026-12-11T12:48:25,whatsapp,where is my order?? still not dispatched,open
+T521,9835519083,2026-12-09T00:52:15,whatsapp,Can you share the tracking link for my shipment?,open
+T522,9843887075,2026-12-11T17:06:16,email,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",resolved
+T523,9888561612,2026-12-06T19:49:32,whatsapp,Can you share the tracking link for my shipment?,resolved
+T524,9829655410,2026-12-10T18:58:04,whatsapp,"Need my coffee before the weekend, any update on dispatch?",open
+T525,9889609131,2026-12-09T01:08:05,email,"Order shipped a couple days back, expected delivery date?",open
+T526,9894982908,2026-12-11T05:43:12,email,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",open
+T527,9886149359,2026-12-10T23:22:14,whatsapp,"Need my coffee before the weekend, any update on dispatch?",open
+T528,9894216001,2026-11-27T22:52:58,email,Where is my coffee? Ordered ages ago and AWB isn't moving,open
+T529,9835320492,2026-12-10T04:26:14,whatsapp,App says delivered yesterday but I didn't receive the parcel,resolved
+T530,9867698610,2026-12-10T05:35:57,email,"Order shipped a couple days back, expected delivery date?",open
+T531,9831361812,2026-11-29T02:30:50,whatsapp,My shipment is stuck in transit for 9 days!! Please escalate,open
+T532,9886960402,2026-11-30T20:17:27,email,Where is my coffee? Ordered ages ago and AWB isn't moving,open
+T533,9880415568,2026-12-01T09:30:15,whatsapp,It's been over a week and my order still hasn't arrived!,open
+T534,9888714010,2026-12-08T13:18:00,whatsapp,"Order shipped a couple days back, expected delivery date?",open
+T535,9867527432,2026-11-26T04:52:17,email,App says delivered yesterday but I didn't receive the parcel,open
+T536,9843446826,2026-12-11T21:00:00,whatsapp,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",open
+T537,9893940940,2026-12-09T12:59:13,whatsapp,Can you share the tracking link for my shipment?,resolved
+T538,9877898694,2026-12-11T01:22:56,instagram,Can you share the tracking link for my shipment?,open
+T539,9847080140,2026-12-09T21:50:42,whatsapp,where is my order?? still not dispatched,resolved
+T540,9888339168,2026-12-10T19:33:10,whatsapp,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",resolved
+T541,9843887075,2026-12-10T22:06:16,whatsapp,"Hi, I ordered 2 days ago and it still says packed. When will it ship?",open
+T542,9843859311,2026-11-27T05:02:37,whatsapp,My shipment is stuck in transit for 9 days!! Please escalate,open
+T543,9873070585,2026-12-11T16:51:24,whatsapp,where is my order?? still not dispatched,open
+T544,9880415568,2026-12-02T11:30:15,instagram,Where is my coffee? Ordered ages ago and AWB isn't moving,open
+T545,9872907576,2026-11-30T03:48:19,whatsapp,App says delivered yesterday but I didn't receive the parcel,open
+T546,9880415568,2026-12-03T04:30:15,whatsapp,My shipment is stuck in transit for 9 days!! Please escalate,open
+T547,9838408562,2026-11-24T07:32:50,email,It's been over a week and my order still hasn't arrived!,open
+T548,9865692629,2026-12-03T05:29:07,email,App says delivered yesterday but I didn't receive the parcel,open
+T549,9888714010,2026-12-09T17:18:00,whatsapp,Can you share the tracking link for my shipment?,open
+T550,9810054484,2026-12-07T20:17:52,instagram,"Courier hasn't updated tracking since yesterday, please check",open

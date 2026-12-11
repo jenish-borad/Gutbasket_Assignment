@@ -1,0 +1,3 @@
+id: kb-010
+topic: products
+text: Daily Brew Classic Cold Brew and Hazelnut Cold Brew are 100% vegan, dairy-free, gluten-free, and contain zero added sugar or artificial preservatives. Only brewed 100% Chikmagalur Arabica coffee, filtered water, and natural hazelnut extract (in the Hazelnut variant).

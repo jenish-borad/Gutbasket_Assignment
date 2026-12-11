@@ -1,0 +1,3 @@
+id: kb-009
+topic: products
+text: Daily Brew sells Classic Cold Brew (200 ml x 6 pack, ₹540), Hazelnut Cold Brew (200 ml x 6 pack, ₹599), 100% Arabica Medium-Roast Coffee Beans (250 g, ₹399), and Freeze-Dried Instant Coffee (100 g, ₹249).

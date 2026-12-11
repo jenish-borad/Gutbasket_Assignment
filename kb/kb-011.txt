@@ -1,0 +1,3 @@
+id: kb-011
+topic: caffeine
+text: A standard 200 ml cup brewed from Daily Brew Arabica roasted beans has roughly 95–120 mg of caffeine depending on grind size and brew ratio. Cold brew is naturally higher in caffeine per bottle (about 150 mg per 200 ml) because of the slow concentrate extraction.

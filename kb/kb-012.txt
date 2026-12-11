@@ -1,0 +1,3 @@
+id: kb-012
+topic: offers
+text: Use promo code BREW15 at checkout for flat 15% off on orders above ₹499. Free shipping applies automatically on all prepaid orders of ₹499 or more; orders under ₹499 have a ₹49 shipping fee.

@@ -1,0 +1,54 @@
+{
+  "default_market": "in",
+  "markets": {
+    "in": {
+      "brand_name": "Daily Brew India",
+      "currency": "INR",
+      "currency_symbol": "₹",
+      "languages": ["en", "hi-Latn"],
+      "shipping": {
+        "dispatch_days": "1-2 business days",
+        "delivery_days": "3-7 business days",
+        "free_shipping_threshold": 499,
+        "cod_fee": 40
+      },
+      "kb_dirs": ["kb/shared", "kb"],
+      "support_handoff": {
+        "channel": "WhatsApp / Email",
+        "hours": "9 AM – 8 PM IST, Mon–Sat",
+        "sla": "within 4 business hours"
+      },
+      "prices": {
+        "classic_cold_brew_6pk": 540,
+        "hazelnut_cold_brew_6pk": 599,
+        "arabica_beans_250g": 399,
+        "instant_coffee_100g": 249
+      }
+    },
+    "ae": {
+      "brand_name": "Daily Brew Dubai",
+      "currency": "AED",
+      "currency_symbol": "AED ",
+      "languages": ["en", "ar"],
+      "shipping": {
+        "dispatch_days": "same day before 2 PM GST, else next business day",
+        "delivery_days": "1-2 business days across Dubai, 2-3 business days across other Emirates",
+        "free_shipping_threshold": 99,
+        "cod_fee": 10
+      },
+      "kb_dirs": ["kb/shared", "kb/ae"],
+      "support_handoff": {
+        "channel": "WhatsApp / Email (English & Arabic)",
+        "hours": "9 AM – 9 PM GST, Daily",
+        "sla": "within 2 hours"
+      },
+      "prices": {
+        "classic_cold_brew_6pk": 49,
+        "hazelnut_cold_brew_6pk": 55,
+        "arabica_beans_250g": 39,
+        "instant_coffee_100g": 25
+      },
+      "system_prompt_locale_note": "Respond in the customer's language (English or Arabic). Quote all prices in AED and use UAE delivery SLAs."
+    }
+  }
+}

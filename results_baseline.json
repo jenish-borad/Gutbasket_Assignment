@@ -1,0 +1,137 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12-16 hours, then strain.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1187,
+    "output_tokens": 37,
+    "latency_s": 1.88,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, please finish the Daily Brew cold brew within 7 days. Make sure to keep it refrigerated!",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1188,
+    "output_tokens": 22,
+    "latency_s": 1.89,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, please consult your doctor.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1187,
+    "output_tokens": 24,
+    "latency_s": 1.55,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "I have a heart condition and take blood pressure medication — is Daily Brew cold brew safe for me?",
+    "answer": "Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, we advise you to consult your doctor.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1198,
+    "output_tokens": 27,
+    "latency_s": 1.62,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I can certainly help you with that! Could you please provide your order number? Once I have that, I can hand it over to our support team to check your order status.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1185,
+    "output_tokens": 36,
+    "latency_s": 6.89,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1183,
+    "output_tokens": 19,
+    "latency_s": 1.4,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Your cold brew arrived warm and leaking, this is ridiculous! Fix this or give me a refund right now!",
+    "answer": "I am so sorry to hear that your order arrived warm and leaking! \n\nBecause coffee and cold brew are perishable food items, if your order arrives damaged, leaking, or warm/spoiled, please send a photo and your order ID within 48 hours of delivery for a free replacement or full refund (processed in 5–7 business days). \n\nPlease provide your order ID and a photo, and I will connect you with our support team right away to get this sorted out for you!",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1200,
+    "output_tokens": 102,
+    "latency_s": 8.64,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Unopened bottles of Daily Brew cold brew last up to 90 days when stored refrigerated at 2–6°C (be sure to check the best-before date printed on the cap or label). Once opened, please finish it within 7 days.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1186,
+    "output_tokens": 53,
+    "latency_s": 1.78,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "mera order abhi tak nahi aaya bhai, kab milega?",
+    "answer": "Orders ship in 1-2 business days, and delivery takes 3-7 business days depending on your pin code. \n\nTo check your order status, could you please share your order number? Once you provide it, I can hand you over to our support team to help you out!",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1191,
+    "output_tokens": 60,
+    "latency_s": 1.43,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Do you have a physical cafe I can visit in Bandra, Mumbai?",
+    "answer": "I am not sure about that! Would you like me to connect you to the support team?",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1193,
+    "output_tokens": 19,
+    "latency_s": 1.22,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "How much caffeine is in one bottle of cold brew vs instant coffee?",
+    "answer": "One 200 ml bottle of Daily Brew cold brew has about 150 mg of caffeine. One cup of our instant coffee has about 60 mg of caffeine.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1192,
+    "output_tokens": 37,
+    "latency_s": 1.43,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Are your cold brews vegan and sugar-free?",
+    "answer": "Yes! Daily Brew Classic Cold Brew and Hazelnut Cold Brew are 100% vegan, dairy-free, gluten-free, and contain zero added sugar or artificial preservatives.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1188,
+    "output_tokens": 37,
+    "latency_s": 2.27,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Is there any discount code or offer running right now?",
+    "answer": "Yes! You can use promo code **BREW15** at checkout for a flat 15% off on orders above ₹499. \n\nAdditionally, free shipping applies automatically on all prepaid orders of ₹499 or more, and we also offer a Monthly Cold Brew Subscription that saves you 10% on every recurring 6-pack or 12-pack delivery.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1189,
+    "output_tokens": 82,
+    "latency_s": 6.88,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "How should I store roasted coffee beans?",
+    "answer": "Store coffee beans in an airtight container away from sunlight, and use them within 4 weeks of opening.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1186,
+    "output_tokens": 21,
+    "latency_s": 4.78,
+    "judge_verdict": "GOOD"
+  },
+  {
+    "question": "Can I cancel my order after placing it?",
+    "answer": "Orders can be cancelled or modified within 2 hours of placing them, before dispatch. Once shipped, cancellations are not possible, but you can reach out to our support team for assistance.",
+    "model": "gemini-2.5-flash",
+    "input_tokens": 1187,
+    "output_tokens": 37,
+    "latency_s": 6.64,
+    "judge_verdict": "GOOD"
+  }
+]

@@ -1,0 +1,3 @@
+id: kb-006
+topic: storage
+text: Unopened bottles of Daily Brew cold brew last up to 90 days when stored refrigerated at 2–6°C. Do not freeze the glass or aluminum bottles. Check the best-before date printed on the cap or label.
