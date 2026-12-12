@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 from typing import Optional
 
@@ -118,7 +119,11 @@ def create_app(
     return app
 
 
+app = create_app()
+
+
 if __name__ == "__main__":
-    application = create_app()
-    print("Daily Brew Support Tool running at http://127.0.0.1:5000")
-    application.run(host="127.0.0.1", port=5000, debug=False)
+    port = int(os.environ.get("PORT", "5000"))
+    host = "0.0.0.0" if "PORT" in os.environ else "127.0.0.1"
+    print(f"Daily Brew Support Tool running at http://{host}:{port}")
+    app.run(host=host, port=port, debug=False)

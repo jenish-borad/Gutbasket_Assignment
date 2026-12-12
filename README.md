@@ -1,6 +1,7 @@
 # Daily Brew — Brew Buddy Optimization (Part B) & WISMO Support Tool (Part C)
 
 A complete solution for the Daily Brew take-home assignment covering:
+- **Live Demo (Render):** https://gutbasket-assignment.onrender.com/
 - **Part B (Mandatory):** Cost- and latency-optimized "Brew Buddy" AI assistant (`baseline.py`, `optimized.py`, `/kb`, `/eval`, multi-provider LLM client, and Dubai multi-market config).
 - **Part C (Internal Tool):** "Where is my order?" (WISMO) internal support console backed by SQLite with B-tree indexes, 1,000 generated orders, 50 tickets, editable status-aware replies, and SLA/repeat-ticket flags.
 

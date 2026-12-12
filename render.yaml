@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: gutbasket-assignment
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn support_tool.app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false

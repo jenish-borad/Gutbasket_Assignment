@@ -97,8 +97,14 @@ def test_flask_endpoints_and_reply_persistence(tmp_path):
 
     stats = client.get("/api/stats").get_json()
     assert stats["total_orders"] == 1000
+    assert stats["total_revenue"] > 0
     assert stats["delayed_shipped_orders"] > 0
     assert stats["repeat_ticket_customers"] > 0
+
+    analytics = client.get("/api/analytics").get_json()
+    assert len(analytics["daily_trend"]) > 0
+    assert len(analytics["by_status"]) == 4
+    assert len(analytics["by_product"]) >= 4
 
     search = client.get("/api/search?q=DB10231").get_json()
     assert len(search["orders"]) >= 2
